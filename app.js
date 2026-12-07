@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PT TerraFaba Nusantara — Interactive UI, Calculator & Product Specs
+   FaBa Indonesia — Interactive UI, Calculator & Product Specs
    ========================================================================== */
 
 (function () {
