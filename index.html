@@ -17,7 +17,9 @@
         html = html
           .replaceAll('assets/', '')
           .replaceAll('TerraFaba', 'Faba Indonesia')
-          .replaceAll('terrafaba.co.id', 'fabaindonesia.co.id');
+          .replaceAll('terrafaba.co.id', 'fabaindonesia.co.id')
+          .replace('Mengubah <span>Fly Ash &amp; Bottom Ash</span> Menjadi Material Infrastruktur Berkelanjutan', 'MENGOLAH POTENSI, MEMBANGUN NEGERI<br><span>FABA — INNOVATION — SUSTAINABILITY</span>')
+          .replace('FaBa Indonesia menghadirkan solusi terintegrasi mulai dari pengambilan tertutup di PLTU\n                        &amp; boiler industri, uji mutu laboratorium, hingga hilirisasi FABA menjadi substitusi semen,\n                        paving block K-400, beton pracetak, dan stabilisasi jalan.', '“Kami percaya bahwa setiap material memiliki potensi. Melalui pengolahan dan pemanfaatan FABA secara profesional dan bertanggung jawab, kami berkomitmen mengubah potensi menjadi nilai serta menjadikannya bagian dari kemajuan industri dan pembangunan negeri.”');
         document.open();
         document.write(html);
         document.close();
