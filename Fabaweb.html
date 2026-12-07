@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PT TerraFaba Nusantara — Pengelolaan &amp; Pemanfaatan FABA Terpadu</title>
+    <meta name="description"
+        content="Mitra tepercaya pengelolaan dan pemanfaatan Fly Ash &amp; Bottom Ash (FABA) dari pembangkit listrik dan industri menjadi material konstruksi hijau berstandar SNI &amp; ASTM." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- =========================================================
+       Header & Navigasi Utama
+       ========================================================= -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-inner">
+            <a href="#beranda" class="brand" aria-label="Beranda PT TerraFaba Nusantara">
+                <div class="brand-mark" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" />
+                        <path d="M12 22V12" />
+                        <path d="M21 7l-9 5-9-5" />
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">TerraFaba</span>
+                    <span class="brand-sub">Pengelolaan &amp; Pemanfaatan FABA</span>
+                </div>
+            </a>
+
+            <nav aria-label="Navigasi utama">
+                <ul class="nav-links">
+                    <li><a href="#regulasi">Regulasi</a></li>
+                    <li><a href="#proses">Alur Sirkular</a></li>
+                    <li><a href="#layanan">Pengelolaan</a></li>
+                    <li><a href="#produk">Produk FABA</a></li>
+                    <li><a href="#kalkulator">Kalkulator CO₂</a></li>
+                    <li><a href="#kepatuhan">Laboratorium</a></li>
+                    <li><a href="#portofolio">Portofolio</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#kontak" class="btn btn--primary btn--sm">Ajukan Kemitraan</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu navigasi"
+                    aria-expanded="false">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Drawer Mobile -->
+        <div class="mobile-drawer" id="mobileDrawer">
+            <ul class="mobile-drawer-links">
+                <li><a href="#regulasi">Regulasi FABA</a></li>
+                <li><a href="#proses">Alur Sirkular</a></li>
+                <li><a href="#layanan">Layanan Pengelolaan</a></li>
+                <li><a href="#produk">Katalog Produk FABA</a></li>
+                <li><a href="#kalkulator">Kalkulator Reduksi CO₂</a></li>
+                <li><a href="#kepatuhan">Laboratorium &amp; Uji Mutu</a></li>
+                <li><a href="#portofolio">Portofolio Proyek</a></li>
+            </ul>
+            <a href="#kontak" class="btn btn--primary" style="width: 100%;">Ajukan Konsultasi Kemitraan</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- =========================================================
+         Hero Section (Full-Bleed Auto-Sliding Backdrop)
+         ========================================================= -->
+        <section class="hero" id="beranda" aria-roledescription="carousel" aria-label="Galeri fasilitas dan pemanfaatan FABA">
+            <div class="hero-bg-slider" aria-hidden="true">
+                <div class="hero-slider-track" id="heroSliderTrack">
+                    <div class="hero-bg-slide">
+                        <img src="assets/hero-plant.jpg"
+                            alt="Fasilitas pengolahan dan silo penyimpanan FABA modern PT TerraFaba Nusantara dengan armada truk tangki pneumatik" />
+                    </div>
+                    <div class="hero-bg-slide">
+                        <img src="assets/hero-precast.jpg"
+                            alt="Pabrik manufaktur beton pracetak U-ditch dan paving block berbasis FABA ramah lingkungan" />
+                    </div>
+                    <div class="hero-bg-slide">
+                        <img src="assets/hero-infrastructure.jpg"
+                            alt="Aplikasi paving block K-400 berbahan FABA pada jalan logistik pelabuhan dan kawasan industri" />
+                    </div>
+                </div>
+                <div class="hero-bg-scrim"></div>
+            </div>
+
+            <div class="container hero-content-wrap">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot" aria-hidden="true"></span>
+                        Kepatuhan Penuh PP No. 22/2021 &amp; Permen LHK No. 19/2021
+                    </div>
+                    <h1 class="hero-title">
+                        Mengubah <span>Fly Ash &amp; Bottom Ash</span> Menjadi Material Infrastruktur Berkelanjutan
+                    </h1>
+                    <p class="hero-desc">
+                        PT TerraFaba Nusantara menghadirkan solusi terintegrasi mulai dari pengambilan tertutup di PLTU
+                        &amp; boiler industri, uji mutu laboratorium, hingga hilirisasi FABA menjadi substitusi semen,
+                        paving block K-400, beton pracetak, dan stabilisasi jalan.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#kontak" class="btn btn--primary">
+                            Jadwalkan Audit &amp; Offtake FABA
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a href="#produk" class="btn btn--secondary">Jelajahi Produk Pemanfaatan</a>
+                    </div>
+
+                    <div class="hero-trust-row">
+                        <div class="trust-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            SNI 2460 &amp; ASTM C618
+                        </div>
+                        <div class="trust-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            Zero-Dust Silo Logistics
+                        </div>
+                        <div class="trust-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                            Pelaporan Manifest Real-Time
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-bottom-bar">
+                    <div class="hero-floating-card" aria-label="Ringkasan performa operasional">
+                        <div>
+                            <div class="floating-stat-label">Rasio Pemanfaatan</div>
+                            <div class="floating-stat-value floating-stat-value--accent">96,4%</div>
+                        </div>
+                        <div>
+                            <div class="floating-stat-label">Kapasitas Tahunan</div>
+                            <div class="floating-stat-value">480rb Ton</div>
+                        </div>
+                        <div>
+                            <div class="floating-stat-label">Armada Tertutup</div>
+                            <div class="floating-stat-value">65+ Unit</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-slider-meta">
+                        <span class="hero-slide-caption" id="heroSlideCaption">01 / Silo Hub &amp; Armada Tangki Pneumatik</span>
+                        <div class="hero-slider-controls">
+                            <button type="button" class="hero-slider-arrow" id="heroPrevBtn" aria-label="Slide sebelumnya">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+                            </button>
+                            <div class="hero-slider-dots" id="heroSliderDots" role="tablist" aria-label="Pilih slide hero">
+                                <button type="button" class="hero-slider-dot is-active" data-slide="0" aria-label="Slide 1" aria-selected="true"></button>
+                                <button type="button" class="hero-slider-dot" data-slide="1" aria-label="Slide 2" aria-selected="false"></button>
+                                <button type="button" class="hero-slider-dot" data-slide="2" aria-label="Slide 3" aria-selected="false"></button>
+                            </div>
+                            <button type="button" class="hero-slider-arrow" id="heroNextBtn" aria-label="Slide berikutnya">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Metrics Strip
+         ========================================================= -->
+        <section class="metrics-strip" aria-label="Dampak dan kapasitas perusahaan">
+            <div class="container metrics-grid">
+                <div class="metric-box">
+                    <div class="metric-number" data-count="485000" data-suffix="+">485.000+</div>
+                    <div class="metric-label">Ton FABA terkelola &amp; terserap per tahun</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-number" data-count="312000" data-suffix=" tCO₂e">312.000 tCO₂e</div>
+                    <div class="metric-label">Emisi karbon dihindari melalui substitusi klinker</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-number" data-count="18" data-suffix=" Mitra">18 Mitra</div>
+                    <div class="metric-label">PLTU &amp; pabrik industri dengan boiler batubara</div>
+                </div>
+                <div class="metric-box">
+                    <div class="metric-number" data-count="100" data-suffix="%">100%</div>
+                    <div class="metric-label">Keterlacakan manifest &amp; uji baku mutu TCLP</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Regulasi & Landasan Hukum FABA (Catalog Style)
+         ========================================================= -->
+        <section class="section" id="regulasi">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Regulasi &amp; Kepatuhan</span>
+                    <h2 class="section-title">Payung Hukum &amp; Standar Teknis Pengelolaan FABA</h2>
+                    <p class="section-lead">
+                        Seluruh rantai pengangkutan, penyimpanan, dan pemanfaatan FABA beroperasi di bawah regulasi
+                        lingkungan hidup serta standar konstruksi nasional yang berlaku di Indonesia.
+                    </p>
+                </div>
+
+                <!-- Filter Tabs Regulasi -->
+                <div class="filter-bar" role="tablist" aria-label="Filter kategori regulasi FABA">
+                    <button class="filter-btn reg-filter-btn is-active" data-reg-filter="all">Semua Regulasi (6)</button>
+                    <button class="filter-btn reg-filter-btn" data-reg-filter="lingkungan">Lingkungan &amp; Non-B3</button>
+                    <button class="filter-btn reg-filter-btn" data-reg-filter="konstruksi">Standar Konstruksi (SNI)</button>
+                    <button class="filter-btn reg-filter-btn" data-reg-filter="tatakelola">Tata Kelola &amp; Audit</button>
+                </div>
+
+                <div class="products-grid" id="regulasiGrid">
+                    <!-- Regulasi 1 -->
+                    <article class="product-card reg-card" data-reg-category="lingkungan">
+                        <div class="product-top">
+                            <span class="product-tag">Peraturan Pemerintah</span>
+                            <span class="product-ratio">Limbah Non-B3</span>
+                        </div>
+                        <h4>PP No. 22 Tahun 2021</h4>
+                        <p>
+                            Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup yang menetapkan FABA dari
+                            PLTU dan boiler berteknologi memenuhi baku mutu sebagai Limbah Non-B3 Terdaftar.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Klasifikasi</span>
+                                <strong>Non-B3 Terdaftar</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Persyaratan</span>
+                                <strong>Rincian Teknis (Rintek)</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-reg-btn" data-reg="pp22">
+                            Lihat Detail Regulasi
+                        </button>
+                    </article>
+
+                    <!-- Regulasi 2 -->
+                    <article class="product-card reg-card" data-reg-category="lingkungan">
+                        <div class="product-top">
+                            <span class="product-tag">Peraturan Menteri</span>
+                            <span class="product-ratio">KLHK</span>
+                        </div>
+                        <h4>Permen LHK No. 19 Tahun 2021</h4>
+                        <p>
+                            Tata cara teknis pengelolaan limbah Non-B3 meliputi pengurangan, penyimpanan sementara,
+                            pengangkutan tertutup, pemanfaatan sebagai bahan baku, hingga pelaporan neraca massa.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Ruang Lingkup</span>
+                                <strong>Simpan, Angkut, Manfaatkan</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Pelaporan</span>
+                                <strong>Berkala per Semester</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-reg-btn" data-reg="permenlhk19">
+                            Lihat Detail Regulasi
+                        </button>
+                    </article>
+
+                    <!-- Regulasi 3 -->
+                    <article class="product-card reg-card" data-reg-category="konstruksi">
+                        <div class="product-top">
+                            <span class="product-tag">Standar Nasional</span>
+                            <span class="product-ratio">Pozzolan Beton</span>
+                        </div>
+                        <h4>SNI 2460:2014 &amp; ASTM C618</h4>
+                        <p>
+                            Standar spesifikasi abu terbang batubara dan pozzolan alami (Kelas F &amp; Kelas C) untuk
+                            digunakan sebagai bahan tambah mineral pada produksi beton siap pakai dan semen.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Oksida Utama</span>
+                                <strong>SiO₂+Al₂O₃+Fe₂O₃ &ge; 50–70%</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Batas LOI</span>
+                                <strong>Maksimal 6,0%</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-reg-btn" data-reg="sni2460">
+                            Lihat Detail Regulasi
+                        </button>
+                    </article>
+
+                    <!-- Regulasi 4 -->
+                    <article class="product-card reg-card" data-reg-category="konstruksi">
+                        <div class="product-top">
+                            <span class="product-tag">Standar Produk</span>
+                            <span class="product-ratio">Pracetak &amp; Jalan</span>
+                        </div>
+                        <h4>SNI 03-0691 &amp; SNI 03-0349</h4>
+                        <p>
+                            Acuan mutu bata beton (paving block) dan batako pejal/berongga yang mengatur kuat tekan
+                            minimum, ketahanan aus, serta batas penyerapan air untuk infrastruktur publik.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Mutu Paving</span>
+                                <strong>Mutu A (K-400) s/d D</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Daya Serap Air</span>
+                                <strong>&le; 3% – 6%</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-reg-btn" data-reg="sni0691">
+                            Lihat Detail Regulasi
+                        </button>
+                    </article>
+
+                    <!-- Regulasi 5 -->
+                    <article class="product-card reg-card" data-reg-category="tatakelola">
+                        <div class="product-top">
+                            <span class="product-tag">Uji Lingkungan</span>
+                            <span class="product-ratio">Akreditasi KAN</span>
+                        </div>
+                        <h4>Uji Karakteristik TCLP &amp; LD50</h4>
+                        <p>
+                            Pengujian Toxicity Characteristic Leaching Procedure secara periodik pada laboratorium
+                            terakreditasi untuk memastikan kadar pelindian logam berat jauh di bawah ambang baku mutu.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Parameter</span>
+                                <strong>Logam Berat &amp; Anorganik</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Validitas</span>
+                                <strong>Lab Terakreditasi KAN</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-reg-btn" data-reg="tclp">
+                            Lihat Detail Regulasi
+                        </button>
+                    </article>
+
+                    <!-- Regulasi 6 -->
+                    <article class="product-card reg-card" data-reg-category="tatakelola">
+                        <div class="product-top">
+                            <span class="product-tag">Penilaian Kinerja</span>
+                            <span class="product-ratio">PROPER &amp; ESG</span>
+                        </div>
+                        <h4>Pelaporan Manifest &amp; PROPER KLHK</h4>
+                        <p>
+                            Sistem pencatatan neraca pemanfaatan FABA yang terverifikasi untuk mendukung pencapaian
+                            peringkat PROPER Biru, Hijau, hingga Emas serta target dekarbonisasi industri.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Keterlacakan</span>
+                                <strong>Manifest Digital 100%</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Dampak ESG</span>
+                                <strong>Reduksi Emisi Scope 3</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-reg-btn" data-reg="proper">
+                            Lihat Detail Regulasi
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Alur Ekonomi Sirkular FABA (Interactive Stepper)
+         ========================================================= -->
+        <section class="section section--alt" id="proses">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Alur Ekonomi Sirkular</span>
+                    <h2 class="section-title">Tata Kelola FABA dari Hulu Pembangkit hingga Hilir Konstruksi</h2>
+                    <p class="section-lead">
+                        Setiap ton abu terbang (Fly Ash) dan abu dasar (Bottom Ash) dikelola dalam sistem tertutup yang
+                        terdokumentasi untuk menjamin kepatuhan lingkungan sekaligus nilai ekonomi material.
+                    </p>
+                </div>
+
+                <div class="process-wrapper">
+                    <div class="process-tabs" role="tablist" aria-label="Tahapan pengelolaan FABA">
+                        <button class="process-tab is-active" role="tab" aria-selected="true" data-step="0">
+                            <span class="process-step-num">01</span>
+                            <div>
+                                <h3 class="process-tab-title">Karakterisasi &amp; Uji Laboratorium</h3>
+                                <p class="process-tab-sub">Pengambilan sampel sumber boiler, uji XRF, LOI, dan TCLP.</p>
+                            </div>
+                        </button>
+                        <button class="process-tab" role="tab" aria-selected="false" data-step="1">
+                            <span class="process-step-num">02</span>
+                            <div>
+                                <h3 class="process-tab-title">Pengangkutan Tertutup &amp; Silo Hub</h3>
+                                <p class="process-tab-sub">Evakuasi bebas ceceran debu via hi-blow tanker &amp; dump
+                                    tertutup.</p>
+                            </div>
+                        </button>
+                        <button class="process-tab" role="tab" aria-selected="false" data-step="2">
+                            <span class="process-step-num">03</span>
+                            <div>
+                                <h3 class="process-tab-title">Benefisiasi &amp; Produksi Material</h3>
+                                <p class="process-tab-sub">Klasifikasi ukuran partikel, blending, dan pencetakan
+                                    pracetak.</p>
+                            </div>
+                        </button>
+                        <button class="process-tab" role="tab" aria-selected="false" data-step="3">
+                            <span class="process-step-num">04</span>
+                            <div>
+                                <h3 class="process-tab-title">Distribusi Proyek &amp; Pelaporan KLHK</h3>
+                                <p class="process-tab-sub">Serah terima manifest digital, Certificate of Analysis, &amp;
+                                    audit berkala.</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="process-detail-card" id="processDetailCard" aria-live="polite">
+                        <div>
+                            <div class="process-detail-code" id="processCode">TAHAP 01 — KARAKTERISASI MATERIAL</div>
+                            <h3 class="process-detail-title" id="processTitle">Validasi Mutu Kimia &amp; Kepatuhan Baku
+                                Mutu Lingkungan</h3>
+                            <p class="process-detail-desc" id="processDesc">
+                                Sebelum diangkut dan dimanfaatkan, tim QC kami mengambil sampel representatif dari
+                                electrostatic precipitator (ESP) maupun bottom ash hopper untuk memastikan konsistensi
+                                sifat pozzolanik dan keamanan lingkungan.
+                            </p>
+                            <ul class="process-checklist" id="processChecklist">
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    Uji komposisi oksida (SiO₂, Al₂O₃, Fe₂O₃, CaO) menggunakan XRF terkalibrasi
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    Pengujian Loss on Ignition (LOI &lt; 6%) dan kehalusan lolos ayakan #325
+                                </li>
+                                <li>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="20 6 9 17 4 12" />
+                                    </svg>
+                                    Uji TCLP &amp; LD50 bersama laboratorium terakreditasi KAN untuk status Non-B3
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="process-kpi-strip">
+                            <div class="process-kpi">
+                                <div class="process-kpi-label" id="processKpi1Label">Standar Acuan</div>
+                                <div class="process-kpi-val" id="processKpi1Val">SNI 2460 &amp; ASTM C618</div>
+                            </div>
+                            <div class="process-kpi">
+                                <div class="process-kpi-label" id="processKpi2Label">Penerbitan CoA</div>
+                                <div class="process-kpi-val" id="processKpi2Val">&lt; 24 Jam per Batch</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Layanan Pengelolaan FABA
+         ========================================================= -->
+        <section class="section" id="layanan">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Layanan Pengelolaan</span>
+                    <h2 class="section-title">Solusi Operasional End-to-End bagi Penghasil FABA</h2>
+                    <p class="section-lead">
+                        Kami mengambil alih kompleksitas logistik, manajemen penimbunan sementara, hingga kepastian
+                        penyerapan hilir agar operasional pembangkit dan pabrik Anda berjalan tanpa hambatan kapasitas
+                        ash yard.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="1" y="3" width="15" height="13" rx="2" />
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                                <circle cx="5.5" cy="18.5" r="2.5" />
+                                <circle cx="18.5" cy="18.5" r="2.5" />
+                            </svg>
+                        </div>
+                        <h3>Logistik Armada Tertutup &amp; Pneumatik</h3>
+                        <p>
+                            Pengangkutan Fly Ash kering menggunakan truk tangki hi-blow bertekanan serta pengangkutan
+                            Bottom Ash dengan dump truck berpenutup terpal hidrolik dan wheel-wash system.
+                        </p>
+                        <ul class="service-list">
+                            <li>GPS tracking &amp; geofencing rute angkutan</li>
+                            <li>Sistem pemuatan dust-free langsung dari silo PLTU</li>
+                            <li>Timbangan digital terintegrasi tiket elektronik</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 21h18" />
+                                <path d="M5 21V7l7-4 7 4v14" />
+                                <path d="M9 21v-6h6v6" />
+                            </svg>
+                        </div>
+                        <h3>Operasi Silo Hub &amp; Manajemen Ash Yard</h3>
+                        <p>
+                            Pengelolaan fasilitas penyimpanan sementara (TPS Non-B3) berstandar lingkungan: sistem
+                            penyiraman otomatis, saluran lindi terkendali, dan pemisahan fraksi Fly Ash serta Bottom
+                            Ash.
+                        </p>
+                        <ul class="service-list">
+                            <li>Silo penyangga kapasitas 18.000 ton</li>
+                            <li>Pemantauan kualitas udara ambien &amp; air lindi</li>
+                            <li>Klasifikasi &amp; pengayakan Bottom Ash terpadu</li>
+                        </ul>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                                <line x1="16" y1="13" x2="8" y2="13" />
+                                <line x1="16" y1="17" x2="8" y2="17" />
+                            </svg>
+                        </div>
+                        <h3>Kepatuhan Regulasi &amp; Manifest Digital</h3>
+                        <p>
+                            Pendampingan dokumen teknis Rincian Teknis (Rintek) pengelolaan limbah Non-B3 serta
+                            pelaporan neraca pemanfaatan berkala untuk mendukung penilaian PROPER Biru hingga Emas.
+                        </p>
+                        <ul class="service-list">
+                            <li>Pelaporan neraca massa bulanan &amp; triwulan</li>
+                            <li>Dokumentasi serah terima ke pengguna akhir (off-taker)</li>
+                            <li>Dukungan audit lingkungan &amp; PROPER KLHK</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Katalog Produk & Pemanfaatan FABA
+         ========================================================= -->
+        <section class="section section--alt" id="produk">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Produk &amp; Pemanfaatan</span>
+                    <h2 class="section-title">Hilirisasi FABA Menjadi Produk Konstruksi Bernilai Tinggi</h2>
+                    <p class="section-lead">
+                        Dengan formulasi rekayasa material yang presisi, FABA menghasilkan struktur beton yang lebih
+                        padat, tahan terhadap serangan sulfat, serta menurunkan jejak karbon proyek hingga 35%.
+                    </p>
+                </div>
+
+                <!-- Featured Showcase Card -->
+                <div class="catalog-showcase">
+                    <div class="catalog-showcase-img">
+                        <img src="assets/faba-products.jpg"
+                            alt="Produk konstruksi berbahan dasar FABA: paving block heksagonal, batako eco-brick, dan panel beton geopolimer" />
+                    </div>
+                    <div class="catalog-showcase-body">
+                        <h3>Material Bangunan Rendah Karbon Berbasis Ekonomi Sirkular</h3>
+                        <p>
+                            Lini manufaktur kami memproduksi beragam produk konstruksi siap pasang maupun bahan baku
+                            curah untuk industri beton siap pakai (ready-mix), proyek infrastruktur jalan, dan kawasan
+                            industri.
+                        </p>
+                        <div class="showcase-pills">
+                            <span class="spec-pill">Pemanfaatan 25%–70% FABA</span>
+                            <span class="spec-pill">Kuat Tekan hingga K-450</span>
+                            <span class="spec-pill">Lolos Uji TCLP &amp; Toksikologi</span>
+                            <span class="spec-pill">Tahan Korosi Air Laut</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="filter-bar" role="tablist" aria-label="Filter kategori produk FABA">
+                    <button class="filter-btn is-active" data-filter="all">Semua Produk (6)</button>
+                    <button class="filter-btn" data-filter="beton">Konstruksi &amp; Beton</button>
+                    <button class="filter-btn" data-filter="jalan">Infrastruktur Jalan</button>
+                    <button class="filter-btn" data-filter="lingkungan">Lingkungan &amp; Reklamasi</button>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+                    <!-- Product 1 -->
+                    <article class="product-card" data-category="beton">
+                        <div class="product-top">
+                            <span class="product-tag">Fly Ash Curah</span>
+                            <span class="product-ratio">100% Pozzolan</span>
+                        </div>
+                        <h4>PozzoAsh® Kelas F &amp; Kelas C</h4>
+                        <p>
+                            Fly Ash terklasifikasi halus untuk substitusi semen Portland (15%–35%) pada batching plant
+                            ready-mix, bendungan, dan pondasi tiang pancang.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Standar</span>
+                                <strong>SNI 2460:2014</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Lolos #325</span>
+                                <strong>&ge; 75%</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-spec-btn" data-product="pozzoash">
+                            Lihat Spesifikasi Teknis
+                        </button>
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article class="product-card" data-category="beton">
+                        <div class="product-top">
+                            <span class="product-tag">Produk Pracetak</span>
+                            <span class="product-ratio">40% FABA</span>
+                        </div>
+                        <h4>TerraPave® Heavy-Duty Paving</h4>
+                        <p>
+                            Paving block (trihex, heksagonal, bata) bertekanan tinggi untuk pelabuhan kontainer, jalur
+                            logistik kawasan industri, dan trotoar perkotaan.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Mutu Tekan</span>
+                                <strong>K-300 s/d K-400</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Standar</span>
+                                <strong>SNI 03-0691-1996</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-spec-btn" data-product="terrapave">
+                            Lihat Spesifikasi Teknis
+                        </button>
+                    </article>
+
+                    <!-- Product 3 -->
+                    <article class="product-card" data-category="beton">
+                        <div class="product-top">
+                            <span class="product-tag">Beton Struktural</span>
+                            <span class="product-ratio">65% FABA</span>
+                        </div>
+                        <h4>GeoCast® Precast &amp; Tetrapod</h4>
+                        <p>
+                            Elemen beton pracetak (U-ditch, box culvert, kanstin, tetrapod pemecah ombak) dengan
+                            ketahanan tinggi terhadap penetrasi ion klorida dan sulfat.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Mutu Tekan</span>
+                                <strong>K-350 s/d K-450</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Reduksi CO₂</span>
+                                <strong>Hingga 48%</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-spec-btn" data-product="geocast">
+                            Lihat Spesifikasi Teknis
+                        </button>
+                    </article>
+
+                    <!-- Product 4 -->
+                    <article class="product-card" data-category="jalan">
+                        <div class="product-top">
+                            <span class="product-tag">Konstruksi Jalan</span>
+                            <span class="product-ratio">70% FABA</span>
+                        </div>
+                        <h4>TerraBase® Sub-Base &amp; Stabilisasi</h4>
+                        <p>
+                            Campuran rekayasa Bottom Ash, Fly Ash, dan kapur/semen dosis rendah untuk lapisan pondasi
+                            jalan (CTB/CTSB) serta perbaikan tanah lunak ekspansif.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Nilai CBR</span>
+                                <strong>&ge; 80% (7 Hari)</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>UCS 7 Hari</span>
+                                <strong>2,5 – 4,2 MPa</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-spec-btn" data-product="terrabase">
+                            Lihat Spesifikasi Teknis
+                        </button>
+                    </article>
+
+                    <!-- Product 5 -->
+                    <article class="product-card" data-category="beton">
+                        <div class="product-top">
+                            <span class="product-tag">Dinding Modular</span>
+                            <span class="product-ratio">50% FABA</span>
+                        </div>
+                        <h4>EcoBrick® Batako Presisi</h4>
+                        <p>
+                            Batako berongga dan pejal ramah lingkungan dengan permukaan halus dan daya serap air rendah
+                            untuk pembangunan gudang, pagar kawasan, dan perumahan.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Mutu Tekan</span>
+                                <strong>K-125 s/d K-175</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>Standar</span>
+                                <strong>SNI 03-0349-1989</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-spec-btn" data-product="ecobrick">
+                            Lihat Spesifikasi Teknis
+                        </button>
+                    </article>
+
+                    <!-- Product 6 -->
+                    <article class="product-card" data-category="lingkungan">
+                        <div class="product-top">
+                            <span class="product-tag">Reklamasi &amp; Tambang</span>
+                            <span class="product-ratio">85% FABA</span>
+                        </div>
+                        <h4>MineFill® CLSM &amp; Penetral Asam</h4>
+                        <p>
+                            Controlled Low-Strength Material (beton alir pengisi rongga) dan bahan amelioran tanah untuk
+                            reklamasi lahan bekas tambang serta pengendali air asam tambang.
+                        </p>
+                        <div class="product-specs">
+                            <div class="product-spec-item">
+                                <span>Flowability</span>
+                                <strong>Self-Leveling</strong>
+                            </div>
+                            <div class="product-spec-item">
+                                <span>pH Stabilizer</span>
+                                <strong>Alkaline Buffer</strong>
+                            </div>
+                        </div>
+                        <button class="btn btn--secondary btn--sm open-spec-btn" data-product="minefill">
+                            Lihat Spesifikasi Teknis
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Kalkulator Pemanfaatan FABA & Reduksi CO2
+         ========================================================= -->
+        <section class="section section--dark" id="kalkulator">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Simulasi Dampak &amp; Kapasitas</span>
+                    <h2 class="section-title">Kalkulator Pemanfaatan FABA &amp; Reduksi Emisi CO₂</h2>
+                    <p class="section-lead">
+                        Hitung estimasi penghematan semen, penurunan emisi karbon, serta output material konstruksi dari
+                        volume FABA yang dihasilkan fasilitas Anda setiap bulan.
+                    </p>
+                </div>
+
+                <div class="calculator-layout">
+                    <!-- Controls -->
+                    <div class="calc-panel">
+                        <div class="calc-group">
+                            <div class="calc-label">
+                                <label for="calcAshType">Jenis Material FABA</label>
+                            </div>
+                            <select id="calcAshType" class="calc-select">
+                                <option value="flyash">Fly Ash (Abu Terbang — Halus &amp; Pozzolanik)</option>
+                                <option value="blended">Campuran FABA 70:30 (Fly Ash + Bottom Ash)</option>
+                                <option value="bottomash">Bottom Ash (Abu Dasar — Agregat Kasar)</option>
+                            </select>
+                        </div>
+
+                        <div class="calc-group">
+                            <div class="calc-label">
+                                <label for="calcVolume">Volume Pasokan FABA per Bulan</label>
+                                <span class="calc-value-badge" id="calcVolumeDisplay">2.500 Ton / Bln</span>
+                            </div>
+                            <input type="range" id="calcVolume" class="calc-range" min="200" max="15000" step="100"
+                                value="2500" />
+                            <div class="calc-range-hints">
+                                <span>200 Ton</span>
+                                <span>5.000 Ton</span>
+                                <span>10.000 Ton</span>
+                                <span>15.000 Ton</span>
+                            </div>
+                        </div>
+
+                        <div class="calc-group">
+                            <div class="calc-label">
+                                <span>Skema Pemanfaatan Utama</span>
+                            </div>
+                            <div class="calc-radio-grid" id="calcAppGroup">
+                                <button type="button" class="calc-radio-btn is-active" data-app="readymix">
+                                    Substitusi Ready-Mix
+                                </button>
+                                <button type="button" class="calc-radio-btn" data-app="paving">
+                                    Paving &amp; Batako
+                                </button>
+                                <button type="button" class="calc-radio-btn" data-app="roadbase">
+                                    Sub-Base Jalan
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Outputs -->
+                    <div class="calc-panel">
+                        <div class="calc-results-grid">
+                            <div class="calc-stat-card calc-stat-card--highlight">
+                                <div class="calc-stat-title">Reduksi Emisi Karbon Tahunan</div>
+                                <div class="calc-stat-number" id="outCo2Yearly">22.500 tCO₂e</div>
+                                <div class="calc-stat-sub" id="outCo2Monthly">1.875 tCO₂e / bulan</div>
+                            </div>
+                            <div class="calc-stat-card">
+                                <div class="calc-stat-title">Penghematan Semen Portland</div>
+                                <div class="calc-stat-number" id="outCementSaved">2.125 Ton/Bln</div>
+                                <div class="calc-stat-sub">Setara reduksi klinker industri</div>
+                            </div>
+                            <div class="calc-stat-card">
+                                <div class="calc-stat-title" id="outProductLabel">Output Beton Siap Pakai</div>
+                                <div class="calc-stat-number" id="outProductVolume">27.778 m³</div>
+                                <div class="calc-stat-sub" id="outProductSub">Dengan substitusi 25% Fly Ash</div>
+                            </div>
+                            <div class="calc-stat-card">
+                                <div class="calc-stat-title">Lahan Timbunan Dihemat</div>
+                                <div class="calc-stat-number" id="outLandSaved">1.785 m³/Bln</div>
+                                <div class="calc-stat-sub" id="outTreesEquiv">Setara serapan ~37.500 pohon/thn</div>
+                            </div>
+                        </div>
+
+                        <div class="calc-breakdown">
+                            <div class="calc-label" style="margin-bottom: 4px;">
+                                <span>Efisiensi Pengalihan dari Ash Yard (Zero-Landfill Target)</span>
+                                <span class="calc-value-badge" id="outDiversionRate">96% Terserap</span>
+                            </div>
+                            <div class="calc-bar-track">
+                                <div class="calc-bar-fill" id="outDiversionBar" style="width: 96%;"></div>
+                            </div>
+                            <p class="calc-disclaimer">
+                                *Estimasi indikatif menggunakan faktor emisi klinker semen ~0,82 tCO₂e/ton (IPCC/WBCSD)
+                                dan densitas curah rata-rata FABA 1,4 ton/m³. Angka aktual divalidasi melalui uji
+                                laboratorium sumber.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Laboratorium Mutu & Kepatuhan Regulasi
+         ========================================================= -->
+        <section class="section section--alt" id="kepatuhan">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Jaminan Mutu &amp; Regulasi</span>
+                    <h2 class="section-title">Laboratorium Pengujian Terintegrasi &amp; Kepatuhan Lingkungan</h2>
+                    <p class="section-lead">
+                        Kami memastikan setiap batch FABA memenuhi syarat teknis konstruksi serta batas aman pelindian
+                        logam berat sesuai ketentuan Kementerian Lingkungan Hidup dan Kehutanan.
+                    </p>
+                </div>
+
+                <div class="lab-grid">
+                    <div class="lab-photo-wrap">
+                        <img src="assets/faba-lab.jpg"
+                            alt="Sampel Fly Ash, Bottom Ash, dan silinder uji kuat tekan beton di laboratorium QC PT TerraFaba Nusantara" />
+                        <div class="lab-caption">
+                            <strong>Laboratorium Kendali Mutu Internal:</strong> Pengujian rutin Fly Ash halus, fraksi
+                            agregat Bottom Ash, serta uji kuat tekan silinder beton umur 7, 14, 28, dan 56 hari.
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="compliance-badges">
+                            <div class="compliance-card">
+                                <strong>PP No. 22 Tahun 2021</strong>
+                                <span>Pengelolaan FABA kategori Limbah Non-B3 Terdaftar dari sumber pembakaran batubara
+                                    memenuhi standar.</span>
+                            </div>
+                            <div class="compliance-card">
+                                <strong>Permen LHK No. 19/2021</strong>
+                                <span>Tata cara pengelolaan limbah Non-B3 mencakup penyimpanan, pengangkutan, dan
+                                    pemanfaatan akhir.</span>
+                            </div>
+                            <div class="compliance-card">
+                                <strong>SNI 2460 &amp; ASTM C618</strong>
+                                <span>Klasifikasi mutu pozzolanik Fly Ash Kelas F dan Kelas C untuk campuran beton
+                                    struktural.</span>
+                            </div>
+                            <div class="compliance-card">
+                                <strong>Uji TCLP &amp; Lab KAN</strong>
+                                <span>Pengujian Toxicity Characteristic Leaching Procedure berkala oleh laboratorium
+                                    terakreditasi.</span>
+                            </div>
+                        </div>
+
+                        <div class="spec-table-wrap">
+                            <table class="spec-table"
+                                aria-label="Perbandingan spesifikasi teknis Fly Ash dan Bottom Ash">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter Uji</th>
+                                        <th>Fly Ash (Kelas F / C)</th>
+                                        <th>Bottom Ash (Terayak)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Total Oksida (SiO₂ + Al₂O₃ + Fe₂O₃)</td>
+                                        <td>&ge; 70% (F) / &ge; 50% (C)</td>
+                                        <td>60% – 80%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Loss on Ignition (LOI)</td>
+                                        <td>&lt; 6,0%</td>
+                                        <td>&lt; 8,0%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Kadar Air (Moisture Content)</td>
+                                        <td>&lt; 1,5% (Kering Silo)</td>
+                                        <td>10% – 18% (Kondisi Lembap)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Ukuran Partikel Dominan</td>
+                                        <td>1 – 45 mikron</td>
+                                        <td>0,075 – 19 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Aplikasi Rekomendasi</td>
+                                        <td>Ready-mix, Pracetak, Semen</td>
+                                        <td>Paving, Batako, Sub-base Jalan</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Portofolio & Studi Kasus
+         ========================================================= -->
+        <section class="section" id="portofolio">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Rekam Jejak Proyek</span>
+                    <h2 class="section-title">Implementasi Pemanfaatan FABA di Proyek Nasional</h2>
+                    <p class="section-lead">
+                        Kolaborasi nyata antara pembangkit listrik, produsen beton pracetak, dan kontraktor
+                        infrastruktur dalam menciptakan nilai tambah ekonomi sirkular.
+                    </p>
+                </div>
+
+                <div class="cases-grid">
+                    <article class="case-card">
+                        <div class="case-meta">
+                            <span>JAWA TENGAH</span>
+                            <span>120.000 TON / THN</span>
+                        </div>
+                        <h3>Perkerasan Kawasan Industri &amp; Pelabuhan Logistik</h3>
+                        <p>
+                            Pengadaan dan aplikasi 420.000 m² paving block K-400 serta lapisan pondasi jalan TerraBase®
+                            menggunakan campuran Fly Ash dan Bottom Ash dari PLTU pesisir.
+                        </p>
+                        <div class="case-result">
+                            Hasil: Penghematan biaya perkerasan 22% &amp; nol penumpukan ash yard
+                        </div>
+                    </article>
+
+                    <article class="case-card">
+                        <div class="case-meta">
+                            <span>BANTEN</span>
+                            <span>185.000 TON / THN</span>
+                        </div>
+                        <h3>Pasokan PozzoAsh® untuk Batching Plant Ready-Mix</h3>
+                        <p>
+                            Operasi armada truk tangki pneumatik 24/7 yang mendistribusikan Fly Ash Kelas F
+                            tersertifikasi ke 9 batching plant komersial di koridor Merak–Jakarta.
+                        </p>
+                        <div class="case-result">
+                            Hasil: Konsistensi kuat tekan 28 hari mencapai &gt;108% beton kontrol
+                        </div>
+                    </article>
+
+                    <article class="case-card">
+                        <div class="case-meta">
+                            <span>KALIMANTAN TIMUR</span>
+                            <span>95.000 TON / THN</span>
+                        </div>
+                        <h3>Stabilisasi Jalan Tambang &amp; Reklamasi MineFill®</h3>
+                        <p>
+                            Pemanfaatan Bottom Ash dan Fly Ash lokal untuk stabilisasi subgrade tanah lunak sepanjang 18
+                            km jalan hauling serta reklamasi pit pascatambang.
+                        </p>
+                        <div class="case-result">
+                            Hasil: Peningkatan CBR tanah dasar dari 3,5% menjadi &gt;75%
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         FAQ Accordion
+         ========================================================= -->
+        <section class="section section--alt" id="faq">
+            <div class="container">
+                <div class="section-header section-header--center">
+                    <span class="eyebrow">Pertanyaan Umum</span>
+                    <h2 class="section-title">Informasi Teknis &amp; Kemitraan FABA</h2>
+                    <p class="section-lead">
+                        Ringkasan pertanyaan yang paling sering diajukan oleh pengelola PLTU, industri pengguna boiler,
+                        maupun kontraktor proyek.
+                    </p>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item is-open">
+                        <button class="faq-trigger" aria-expanded="true">
+                            Bagaimana status hukum FABA dalam regulasi Indonesia saat ini?
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                        </button>
+                        <div class="faq-panel" style="max-height: 220px;">
+                            <div class="faq-panel-inner">
+                                Berdasarkan PP No. 22 Tahun 2021 dan Permen LHK No. 19 Tahun 2021, FABA yang berasal
+                                dari pembakaran batubara pada pembangkit listrik maupun kegiatan industri dengan
+                                teknologi boiler tertentu (seperti pulverized coal atau chain grate stoker yang memenuhi
+                                baku mutu) dikategorikan sebagai Limbah Non-B3 Terdaftar, sehingga pengelolaannya
+                                mengikuti persetujuan Rincian Teknis (Rintek) Non-B3.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            Berapa volume minimum FABA untuk kerja sama pengangkutan dan offtake?
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                        </button>
+                        <div class="faq-panel">
+                            <div class="faq-panel-inner">
+                                Kami melayani kontrak pengambilan rutin mulai dari 300 ton per bulan untuk boiler
+                                industri hingga lebih dari 20.000 ton per bulan untuk pembangkit skala utilitas (PLTU),
+                                baik dengan skema pengangkutan mandiri maupun pengelolaan on-site.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            Apakah kontraktor dapat memesan produk beton atau paving FABA bersertifikat mutu?
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                        </button>
+                        <div class="faq-panel">
+                            <div class="faq-panel-inner">
+                                Ya. Setiap pengiriman produk jadi (paving block TerraPave®, batako EcoBrick®, pracetak
+                                GeoCast®) maupun Fly Ash curah PozzoAsh® dilengkapi hasil uji kuat tekan laboratorium
+                                serta dokumen Certificate of Analysis (CoA) yang memenuhi acuan SNI dan ASTM.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            Bagaimana jaminan keterlacakan dan pelaporan untuk audit lingkungan / PROPER?
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                        </button>
+                        <div class="faq-panel">
+                            <div class="faq-panel-inner">
+                                Setiap ritase tercatat secara digital mulai dari penimbangan di lokasi penghasil,
+                                pelacakan GPS armada, hingga bukti pemanfaatan akhir oleh industri beton atau proyek
+                                konstruksi. Laporan neraca massa disampaikan secara berkala setiap bulan untuk mendukung
+                                pelaporan resmi instansi terkait.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+         Kontak & Formulir Penawaran (RFQ)
+         ========================================================= -->
+        <section class="section" id="kontak">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-card">
+                        <span class="eyebrow" style="margin-bottom: 14px;">Hubungi Tim Teknik &amp; Niaga</span>
+                        <h3>Diskusikan Kebutuhan Pengelolaan atau Pembelian Material FABA</h3>
+                        <p>
+                            Tim engineering dan logistik kami siap melakukan survei sumber FABA, uji sampel laboratorium
+                            awal, serta menyusun skema kemitraan jangka panjang.
+                        </p>
+
+                        <div class="contact-detail-list">
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Kantor Pusat Jakarta</strong>
+                                    <span>Menara Hijau Nusantara Lt. 12, Jl. Jend. Sudirman Kav. 48, Jakarta
+                                        Selatan</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M3 21h18" />
+                                        <path d="M5 21V7l7-4 7 4v14" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Plant &amp; Silo Hub Operasional</strong>
+                                    <span>Kawasan Industri Cilegon (Banten) &amp; Gresik (Jawa Timur)</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>Email &amp; Hotline Niaga</strong>
+                                    <span>kemitraan@terrafaba.co.id &bull; +62 21 5550 8840</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card">
+                        <h3 style="font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 6px;">Formulir
+                            Permintaan Penawaran &amp; Konsultasi</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.92rem; margin: 0 0 24px;">
+                            Lengkapi data di bawah ini. Tim kami merespons dalam 1 hari kerja beserta jadwal pengambilan
+                            sampel atau katalog harga.
+                        </p>
+
+                        <form id="rfqForm" novalidate>
+                            <div class="form-grid">
+                                <div class="form-field">
+                                    <label for="fullName">Nama Lengkap *</label>
+                                    <input type="text" id="fullName" name="fullName" placeholder="Contoh: Budi Santoso"
+                                        required />
+                                </div>
+                                <div class="form-field">
+                                    <label for="companyName">Nama Perusahaan / Instansi *</label>
+                                    <input type="text" id="companyName" name="companyName"
+                                        placeholder="Contoh: PT Energi Mandiri Tbk" required />
+                                </div>
+                                <div class="form-field">
+                                    <label for="email">Email Perusahaan *</label>
+                                    <input type="email" id="email" name="email" placeholder="nama@perusahaan.co.id"
+                                        required />
+                                </div>
+                                <div class="form-field">
+                                    <label for="phone">Nomor WhatsApp / Telepon *</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+62 812 xxxx xxxx"
+                                        required />
+                                </div>
+                                <div class="form-field">
+                                    <label for="partnerType">Kategori Kemitraan *</label>
+                                    <select id="partnerType" name="partnerType" required>
+                                        <option value="">Pilih kategori mitra...</option>
+                                        <option value="Penghasil FABA (PLTU / Boiler Industri)">Penghasil FABA (PLTU /
+                                            Boiler Industri)</option>
+                                        <option value="Pembeli Fly Ash Curah / Ready-Mix">Pembeli Fly Ash Curah /
+                                            Ready-Mix</option>
+                                        <option value="Kontraktor Infrastruktur &amp; Paving">Kontraktor Infrastruktur
+                                            &amp; Paving</option>
+                                        <option value="Reklamasi Tambang &amp; Konsultan">Reklamasi Tambang &amp;
+                                            Konsultan</option>
+                                    </select>
+                                </div>
+                                <div class="form-field">
+                                    <label for="estVolume">Estimasi Volume / Kebutuhan</label>
+                                    <input type="text" id="estVolume" name="estVolume"
+                                        placeholder="Contoh: 2.000 Ton/Bulan atau 15.000 m²" />
+                                </div>
+                                <div class="form-field form-field--full">
+                                    <label for="notes">Catatan Proyek &amp; Lokasi</label>
+                                    <textarea id="notes" name="notes" rows="3"
+                                        placeholder="Jelaskan lokasi pabrik/proyek, jenis FABA, atau spesifikasi mutu yang dibutuhkan..."></textarea>
+                                </div>
+                            </div>
+
+                            <div
+                                style="margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;">
+                                <span style="font-size: 0.8rem; color: var(--text-muted);">* Data Anda terjaga
+                                    kerahasiaannya untuk keperluan evaluasi teknis.</span>
+                                <button type="submit" class="btn btn--primary">Kirim Permintaan Penawaran</button>
+                            </div>
+
+                            <div class="form-success-banner" id="formSuccessBanner" role="status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+       Footer
+       ========================================================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#beranda" class="brand">
+                        <div class="brand-mark" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" />
+                                <path d="M12 22V12" />
+                                <path d="M21 7l-9 5-9-5" />
+                            </svg>
+                        </div>
+                        <div class="brand-text">
+                            <span class="brand-name">TerraFaba</span>
+                            <span class="brand-sub">PT TerraFaba Nusantara</span>
+                        </div>
+                    </a>
+                    <p class="footer-brand-desc">
+                        Perusahaan pengelolaan dan pemanfaatan Fly Ash &amp; Bottom Ash (FABA) terpadu yang
+                        menghubungkan sektor energi dengan infrastruktur rendah karbon di Indonesia.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Navigasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#regulasi">Regulasi FABA</a></li>
+                        <li><a href="#proses">Alur Ekonomi Sirkular</a></li>
+                        <li><a href="#layanan">Layanan Pengelolaan</a></li>
+                        <li><a href="#produk">Katalog Produk FABA</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Produk Utama</h4>
+                    <ul class="footer-links">
+                        <li><a href="#produk">PozzoAsh® Kelas F &amp; C</a></li>
+                        <li><a href="#produk">TerraPave® Paving K-400</a></li>
+                        <li><a href="#produk">GeoCast® Pracetak</a></li>
+                        <li><a href="#produk">TerraBase® Sub-Base Jalan</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Standar &amp; Kepatuhan</h4>
+                    <ul class="footer-links">
+                        <li><a href="#kepatuhan">PP No. 22 Tahun 2021</a></li>
+                        <li><a href="#kepatuhan">Permen LHK No. 19 Tahun 2021</a></li>
+                        <li><a href="#kepatuhan">SNI 2460 &amp; ASTM C618</a></li>
+                        <li><a href="#kontak">Jadwalkan Audit Sampel</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 PT TerraFaba Nusantara. Seluruh hak cipta dilindungi.</span>
+                <span>Pengelolaan &amp; Pemanfaatan FABA Berkelanjutan &bull; Indonesia</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+       Modal Spesifikasi Teknis Produk
+       ========================================================= -->
+    <div class="modal-backdrop" id="specModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <button class="modal-close" id="modalCloseBtn" aria-label="Tutup detail produk">&times;</button>
+            <div class="modal-meta" id="modalCategory">SPESIFIKASI TEKNIS</div>
+            <h3 id="modalTitle">Nama Produk</h3>
+            <p id="modalDesc" style="color: var(--text-secondary); font-size: 0.94rem; margin: 0;"></p>
+            <ul class="modal-spec-list" id="modalSpecList"></ul>
+            <div style="display: flex; justify-content: flex-end; gap: 10px;">
+                <button type="button" class="btn btn--secondary btn--sm" id="modalDismissBtn">Tutup</button>
+                <a href="#kontak" class="btn btn--primary btn--sm" id="modalOrderBtn">Minta Penawaran Produk Ini</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
