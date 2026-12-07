@@ -3,30 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Faba Indonesia</title>
+  <meta name="description" content="Portal informasi FABA dan profil perusahaan Faba Indonesia.">
+  <title>Faba Indonesia | Portal FABA</title>
+  <style>html,body{height:100%;margin:0}iframe{display:block;width:100%;height:100%;border:0}</style>
 </head>
 <body>
-  <p style="font-family:system-ui;padding:24px">Memuat Faba Indonesia...</p>
+  <iframe id="portal" src="Fabaweb.html" title="Portal Faba Indonesia"></iframe>
   <script>
-    fetch('./Fabaweb.html')
-      .then(function (response) {
-        if (!response.ok) throw new Error('Gagal memuat halaman');
-        return response.text();
-      })
-      .then(function (html) {
-        html = html
-          .replaceAll('assets/', '')
-          .replaceAll('TerraFaba', 'Faba Indonesia')
-          .replaceAll('terrafaba.co.id', 'fabaindonesia.co.id')
-          .replace('Mengubah <span>Fly Ash &amp; Bottom Ash</span> Menjadi Material Infrastruktur Berkelanjutan', 'MENGOLAH POTENSI, MEMBANGUN NEGERI<br><span>FABA — INNOVATION — SUSTAINABILITY</span>')
-          .replace('FaBa Indonesia menghadirkan solusi terintegrasi mulai dari pengambilan tertutup di PLTU\n                        &amp; boiler industri, uji mutu laboratorium, hingga hilirisasi FABA menjadi substitusi semen,\n                        paving block K-400, beton pracetak, dan stabilisasi jalan.', '“Kami percaya bahwa setiap material memiliki potensi. Melalui pengolahan dan pemanfaatan FABA secara profesional dan bertanggung jawab, kami berkomitmen mengubah potensi menjadi nilai serta menjadikannya bagian dari kemajuan industri dan pembangunan negeri.”');
-        document.open();
-        document.write(html);
-        document.close();
-      })
-      .catch(function () {
-        document.body.innerHTML = '<p style="font-family:system-ui;padding:24px">Halaman tidak dapat dimuat. Silakan muat ulang.</p>';
+    document.getElementById('portal').addEventListener('load', function () {
+      var doc = this.contentDocument;
+      if (!doc) return;
+
+      doc.title = 'Faba Indonesia | Portal FABA dan Company Profile';
+
+      doc.querySelectorAll('img[src^="assets/"]').forEach(function (img) {
+        img.setAttribute('src', img.getAttribute('src').replace(/^assets\//, ''));
       });
+
+      doc.querySelectorAll('.brand-name').forEach(function (el) {
+        el.textContent = 'Faba Indonesia';
+      });
+
+      var heroTitle = doc.querySelector('.hero-title');
+      if (heroTitle) {
+        heroTitle.innerHTML = 'MENGOLAH POTENSI, MEMBANGUN NEGERI<br><span>FABA — INNOVATION — SUSTAINABILITY</span>';
+      }
+
+      var heroDesc = doc.querySelector('.hero-desc');
+      if (heroDesc) {
+        heroDesc.textContent = '“Kami percaya bahwa setiap material memiliki potensi. Melalui pengolahan dan pemanfaatan FABA secara profesional dan bertanggung jawab, kami berkomitmen mengubah potensi menjadi nilai serta menjadikannya bagian dari kemajuan industri dan pembangunan negeri.”';
+      }
+
+      doc.querySelectorAll('body *').forEach(function (el) {
+        el.childNodes.forEach(function (node) {
+          if (node.nodeType === 3 && node.nodeValue) {
+            node.nodeValue = node.nodeValue.replace(/TerraFaba/g, 'Faba Indonesia').replace(/terrafaba\.co\.id/g, 'fabaindonesia.co.id');
+          }
+        });
+      });
+    });
   </script>
 </body>
 </html>
