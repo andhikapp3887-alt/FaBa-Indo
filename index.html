@@ -3,11 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=./Fabaweb.html">
-  <title>FaBa Indonesia</title>
-  <script>window.location.replace('./Fabaweb.html');</script>
+  <title>Faba Indonesia</title>
 </head>
 <body>
-  <p><a href="./Fabaweb.html">Buka FaBa Indonesia</a></p>
+  <p style="font-family:system-ui;padding:24px">Memuat Faba Indonesia...</p>
+  <script>
+    fetch('./Fabaweb.html')
+      .then(function (response) {
+        if (!response.ok) throw new Error('Gagal memuat halaman');
+        return response.text();
+      })
+      .then(function (html) {
+        html = html
+          .replaceAll('assets/', '')
+          .replaceAll('TerraFaba', 'Faba Indonesia')
+          .replaceAll('terrafaba.co.id', 'fabaindonesia.co.id');
+        document.open();
+        document.write(html);
+        document.close();
+      })
+      .catch(function () {
+        document.body.innerHTML = '<p style="font-family:system-ui;padding:24px">Halaman tidak dapat dimuat. Silakan muat ulang.</p>';
+      });
+  </script>
 </body>
 </html>
